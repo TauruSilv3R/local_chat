@@ -1,0 +1,71 @@
+# Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Environment variables
+.env
+*.env
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# VSCode settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# Jupyter Notebook checkpoints
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+# ==========================
+# Virtual environments
+# ==========================
+.venv/
+venv/
+env/
+
+# ==========================
+# Environment variables
+# ==========================
+.env
+
+# ==========================
+# Models & large binaries
+# ==========================
+*.gguf
+vosk/
+data/models/*
+!data/models/.keep
+
+# ==========================
+# Logs & runtime
+# ==========================
+sessions/
+*.log
+
+# ==========================
+# IDE & OS files
+# ==========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
